@@ -1,0 +1,16 @@
+*.pth
+
+__pycache__/
+*.pyc
+
+data/
+logs/
+
+static/uploads/
+
+fake/
+real/
+
+training_history.png
+
+*.csv
